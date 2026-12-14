@@ -1,17 +1,18 @@
 <!-- 헤더 웨이브 배너 -->
 
-![header](https://capsule-render.vercel.app/api?type=waving\&color=0:6366f1,50:818cf8,100\:c4b5fd\&height=220\&section=header\&text=이채린's%20Github\&fontSize=52\&fontAlign=50\&fontAlignY=38\&fontColor=ffffff\&desc=배우며%20만들고%2C%20성장하는%20프론트엔드%20개발자\&descSize=18\&descAlignY=58\&animation=fadeIn)
+![header](https://capsule-render.vercel.app/api?type=waving&color=0:6366f1,50:818cf8,100:c4b5fd&height=220&section=header&text=이채린's%20Github&fontSize=52&fontAlign=50&fontAlignY=38&fontColor=ffffff&desc=화면부터%20서버까지%2C%20서비스%20전체를%20만드는%20풀스택%20개발자&descSize=18&descAlignY=58&animation=fadeIn)
 
 <br>
 
 ## 🧑‍💻 소개 (About Me)
 
-> **"기초를 지키며 트렌드를 입히는, 동양미래대 2학년 개발자 이채린입니다."**
+> **"화면부터 서버까지, 서비스 전체 흐름을 직접 구현하며 성장하는 개발자 이채린입니다."**
 
-* 🏫 동양미래대학교 컴퓨터소프트웨어공학과 재학 중
-* 💻 React와 TypeScript를 중심으로 프론트엔드 개발 학습 중
-* 🏆 솜커톤 **우수상** 수상 `RarePick`
-* 🌱 UMC 웹 파트 **Challenger** 활동 중
+* 🏫 동양미래대학교 컴퓨터소프트웨어공학과 2학년
+* 💻 React · TypeScript로 화면을, Java · Spring Boot · MySQL로 서버를 만듭니다
+* 🚀 총학생회 물품 대여 시스템 **빌려드립니다** 백엔드·인프라 개발 및 운영 배포
+* 📱 UMC 모바일 파트 **Challenger** 활동 중 (2026.09 ~) · 이전 웹 파트 (2026.03 ~ 2026.08)
+* 🏆 솜커톤 **우수상** `RarePick`
 * 📬 `coth4498@naver.com`
 
 <br>
@@ -20,142 +21,127 @@
 
 ## 🌐 Portfolio
 
-> 제가 진행한 프로젝트와 성장 과정을 정리한 개인 포트폴리오 웹사이트입니다.
-
-| 구분                | 링크                                                                                        |
-| ----------------- | ----------------------------------------------------------------------------------------- |
-| 🖥 Portfolio Site | [포트폴리오 바로가기](https://lcr-s-portfolio.vercel.app/)                                                            |
-| 📄 Notion Resume  | [노션 이력서 바로가기](https://app.notion.com/p/38198896a76e80f0aeb3dca2a4d5fc4e?source=copy_link) |
-| 🐱 GitHub         | [Chae102](https://github.com/Chae102)                                                     |
+| 구분 | 링크 |
+| --- | --- |
+| 🖥 Portfolio Site | [포트폴리오 바로가기](https://lcr-s-portfolio.vercel.app/) |
+| 📄 Notion Resume | [노션 이력서 바로가기](https://app.notion.com/p/38198896a76e80f0aeb3dca2a4d5fc4e?source=copy_link) |
+| 🐱 GitHub | [Chae102](https://github.com/Chae102) |
 
 <br>
 
 ---
 
-## 🗂️ 경험 및 프로젝트 (Experience & Projects)
+## ⭐ 대표 프로젝트 (Featured)
 
-### 🎓 1학년
+### 🎓 [Team · 실서비스] 빌려드립니다 `Campus Loan`
 
-#### 🧩 [Team] 쉼표하우스 `Comma House`
+> *"빌리는 건 간편하게, 관리는 확실하게." — 동양미래대학교 총학생회 물품 대여 관리 시스템*
 
-> *"지친 일상 속 쉼표를 제공하는 숙소 예약 웹사이트"*
+* Google Forms와 스프레드시트로 하던 총학생회 물품 대여 업무를 하나의 웹사이트로 통합
+* **Backend · Infra 담당:** 레포 초기 설정, DB·API 설계, 대여·반납·운영 정책 구현, 외부 API 연동, AWS 배포
+* 운영시간·공휴일·시험기간·재고·이용 제한을 서버가 검사해 신청 가능 여부를 즉시 안내
+* SOLAPI 문자 알림, 공휴일 API, Google Sheets 당직표 연동 · 관리자 동시 승인 동시성 테스트
+* Docker Compose + Nginx + Let's Encrypt로 AWS EC2에 HTTPS 운영 배포
+* 2026.11 ~ 2026.12 · 2명 · [GitHub](https://github.com/dmu-loan/campus-loan) · [서비스](https://dmu-loan.duckdns.org) · [시연 영상](https://youtu.be/msQ9DK5V0uQ)
 
-* HTML, CSS, JavaScript를 활용해 제작한 **첫 팀 프로젝트**
-* 팀장으로서 전체 프로젝트 관리, 역할 분담, 페이지 연결 구조 설계 담당
-* 메인 페이지, 숙소 상세 페이지, 예약/결제 페이지, 마이페이지 흐름 구현
-* 백엔드 연동 없이 UI와 페이지 이동 중심으로 숙소 예약 서비스 흐름 구현
-* 핵심 가치 : **웹 표준, UI 레이아웃 설계, 팀 프로젝트 협업 경험**
+![Java](https://img.shields.io/badge/Java%2017-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
+![Spring Security](https://img.shields.io/badge/Spring%20Security-6DB33F?style=flat-square&logo=springsecurity&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker%20Compose-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white)
+![AWS EC2](https://img.shields.io/badge/AWS%20EC2-FF9900?style=flat-square&logo=amazonec2&logoColor=white)
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square\&logo=html5\&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square\&logo=css3\&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square\&logo=javascript\&logoColor=black)
+<br>
+
+### 🎓 [Team · 공모전] 오름 `Oreum`
+
+> *"월급이 오르면, 생활비도 오를까?" — AI 기반 복지 절벽 탐지·자립경로 시뮬레이터*
+
+* 2026 사회보장 데이터를 활용한 AI 혁신 아이디어 경진대회 출품작
+* **기획 · 데이터 분석 · 풀스택 개발:** 데이터 수집·분석, 계산 엔진, 웹 앱·관리자 화면, AI 규칙 변환 파이프라인, 배포, 발표
+* 소득이 늘 때 혜택이 한꺼번에 끊기는 구간(복지 절벽)을 소득 1만 원 단위로 계산해 시각화
+* 복지로 원문을 GPT-5가 계산 규칙 초안으로 변환 → 담당자가 원문과 비교해 승인한 규칙만 계산에 사용
+* 같은 계산을 Python·JavaScript 두 엔진으로 돌려 결과 일치를 자동 검사
+* 2026.11 ~ 2026.12 · 3명 · [GitHub](https://github.com/oreum-welfare/oreum) · [시연 앱](https://oreum-theta.vercel.app) · [시연 영상](https://youtu.be/X3fH_7oZhvk)
+
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![OpenAI](https://img.shields.io/badge/OpenAI%20API-412991?style=flat-square&logo=openai&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
+
+<br>
+
+### 🎓 [Team · UMC] Pebble
+
+> *"할 일은 가볍게, 마감은 확실하게." — Category → Milestone → Task 계층형 투두리스트*
+
+* UMC 웹 파트 팀 프로젝트 (프론트엔드 4명 · 백엔드 6명)
+* **Frontend 담당:** 랜딩·설정 페이지 구현, 인증·캘린더·리포트 등 앱 전반 다크모드 적용, 공통 컴포넌트 스타일 정리
+* 프론트엔드 저장소 최다 커밋 · PR마다 타입 검사·린트·테스트·빌드 자동 검증
+* 2026.06 ~ 2026.08 · [GitHub](https://github.com/umc-pebble/Pebble-Frontend) · [배포](https://pebble-frontend-six.vercel.app)
+
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![Zustand](https://img.shields.io/badge/Zustand-443E38?style=flat-square)
+![Axios](https://img.shields.io/badge/Axios-5A29E4?style=flat-square&logo=axios&logoColor=white)
+
+<br>
+
+### 🎓 [Team · 공모전] TIREON
+
+> *"운전을 배우는 순간부터, 더 나은 운전 습관까지" — 현대자동차 Pleos Connect 차량 데이터 기반 운전 코칭 앱*
+
+* 차량 신호로 급가속·급제동·급조향·방향지시등 누락을 감지하고 음성(TTS)과 화면으로 코칭
+* **기획 · QA · 버그 수정:** 공모전 기획서·제출 문서 작성, 코드 검토와 에뮬레이터 검증, 후진 판정·실시간 코칭 안내 오류 수정
+* 2026.11 · 3명 · [GitHub](https://github.com/TIREON1/TIREON)
+
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
+![Android Automotive](https://img.shields.io/badge/Android%20Automotive-3DDC84?style=flat-square&logo=android&logoColor=white)
+
+<br>
+
+### 🎓 [Team · IoT] LED 타일 카트 배틀 아레나
+
+> *6×6 LED 바닥 위에서 자율주행 카트 두 대가 점수 칸을 차지하고 서로 공격하는 IoT 대전 게임*
+
+* 카트(Arduino) · 게임 서버(Raspberry Pi) · 바닥 LED(ESP32 + WS2812B 551개) · 웹 모니터링을 블루투스와 Wi-Fi로 연결
+* **기획 · 시스템 설계 · 하드웨어 · 소프트웨어 통합:** 게임 규칙 설계, 부품 선정, LED 바닥 제작과 36칸 좌표 매핑, 센서 기준값 조정, AI를 활용한 게임 로직 구현, 통합 테스트
+* 2026.12 · 2명 · [GitHub](https://github.com/Chae102/autonomous-battle-kart)
+
+![Arduino](https://img.shields.io/badge/Arduino-00979D?style=flat-square&logo=arduino&logoColor=white)
+![Raspberry Pi](https://img.shields.io/badge/Raspberry%20Pi-A22846?style=flat-square&logo=raspberrypi&logoColor=white)
+![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 
 <br>
 
 ---
 
-### 🎓 2학년
+## 🗂️ 그 밖의 프로젝트 (Other Projects)
 
-#### 🧩 [Solo] REWIND
-
-> *"1970년대부터 2020년대까지, 시대별 영화를 탐색하는 레트로 영화 아카이브"*
-
-* TMDB API를 활용한 시대별 영화 큐레이션 웹 서비스
-* 시대별 TOP 10 영화, 영화 상세 정보, OTT 제공 정보 확인 기능 구현
-* `MY LIST` 기능을 통해 관심 영화를 localStorage에 저장
-* React Router를 활용한 프로젝트 상세 페이지 및 영화 상세 흐름 구성
-* 핵심 가치 : **API 연동, 상태 관리, 라우팅, 사용자 중심 콘텐츠 탐색 경험**
-
-![React](https://img.shields.io/badge/React-20232A?style=flat-square\&logo=react\&logoColor=61DAFB)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square\&logo=typescript\&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square\&logo=vite\&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square\&logo=tailwindcss\&logoColor=white)
-![TMDB API](https://img.shields.io/badge/TMDB%20API-01B4E4?style=flat-square\&logo=themoviedatabase\&logoColor=white)
-![React Router](https://img.shields.io/badge/React%20Router-CA4245?style=flat-square\&logo=reactrouter\&logoColor=white)
+| 프로젝트 | 설명 | 기술 | 링크 |
+| --- | --- | --- | --- |
+| **REWIND** `Solo` | TMDB API로 시대별 명작 영화와 시청 가능한 OTT를 보여 주는 레트로 영화 아카이브 | React, TypeScript, Tailwind CSS | [GitHub](https://github.com/Chae102/REWIND) |
+| **A.R.I.** `Solo` | 다중 센서로 화재·고온·암흑·전복 위험을 감지하는 자율주행 재난대응 로봇 (중간값 필터, 논블로킹 제어) | Arduino, C/C++ | [GitHub](https://github.com/Chae102/ari-rescue-robot) |
+| **My Google** `Solo` | 검색·시간·날씨·할 일·뉴스를 한 화면에 모은 개인 맞춤형 대시보드 | React, JavaScript, Open-Meteo API | [GitHub](https://github.com/Chae102/MyGoogle) |
+| **RarePick** `Team` 🏆 | 특수동물 보호자를 위한 AI 진단·병원 추천 서비스 기획과 와이어프레임 (솜커톤 우수상) | 서비스 기획, 와이어프레임 | - |
+| **쉼표하우스** `Team` | 첫 팀 프로젝트, 팀장으로 진행한 숙소 예약 웹사이트 (웹프로그래밍 기초 기말) | HTML, CSS, JavaScript | [GitHub](https://github.com/Chae102/commahouse) |
 
 <br>
 
-#### 🧩 [Solo] A.R.I. `Autonomous Rescue Intelligence`
+---
 
-> *"다중 센서 기반 스마트 자율주행 재난대응 로봇"*
+## 🌱 활동 (Activities)
 
-* 화재, 고온, 어두운 공간, 전복 위험을 감지하는 IoT / Embedded 프로젝트
-* 초음파 센서와 서보모터를 활용해 장애물 감지 및 회피 주행 구현
-* DHT11, 불꽃 감지 센서, 조도 센서, MPU6050 자이로 센서 연동
-* Median Filter를 적용해 초음파 센서 값 튐 현상 개선
-* LCD와 부저를 활용해 위험 상황을 사용자에게 알림
-* 핵심 가치 : **센서 제어, 모터 제어, 하드웨어 문제 해결, 임베디드 시스템 경험**
-
-![Arduino](https://img.shields.io/badge/Arduino-00979D?style=flat-square\&logo=arduino\&logoColor=white)
-![C++](https://img.shields.io/badge/C%2FC++-00599C?style=flat-square\&logo=cplusplus\&logoColor=white)
-![Sensor](https://img.shields.io/badge/Multi%20Sensor-6366F1?style=flat-square)
-![LCD](https://img.shields.io/badge/I2C%20LCD-4B5563?style=flat-square)
-![Robot](https://img.shields.io/badge/Autonomous%20Robot-C4B5FD?style=flat-square)
-
-<br>
-
-#### 🧩 [Solo] 서가로 `Seogaro`
-
-> *"AI가 사용자를 화면이 아닌, 실제 오프라인 도서관으로 이끄는 O2O 독서 플랫폼"*
-
-* 책 검색과 주변 도서관 정보를 연결하는 O2O 독서 경험 플랫폼
-* 도서관 방문과 독서 여권, 스탬프 기능을 통해 오프라인 독서 경험 유도
-* 서비스 기획부터 화면 흐름, UI 구조 설계까지 진행
-* 핵심 가치 : **서비스 기획, 사용자 행동 유도, 오프라인 경험 연결**
-
-![React](https://img.shields.io/badge/React-20232A?style=flat-square\&logo=react\&logoColor=61DAFB)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square\&logo=typescript\&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square\&logo=vite\&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square\&logo=tailwindcss\&logoColor=white)
-
-<br>
-
-#### 🧩 [Solo] 맞춤형 구글 대시보드
-
-> *"사용자 위치와 API 데이터를 기반으로 개인화 정보를 보여주는 대시보드"*
-
-* Fetch API와 Geolocation API를 활용한 개인화 대시보드 프로젝트
-* 사용자 위치 기반 데이터 요청 및 화면 출력 흐름 구현
-* 카드형 UI와 대시보드 레이아웃을 통해 정보를 한눈에 볼 수 있도록 구성
-* 핵심 가치 : **브라우저 Web API 활용, 비동기 통신, 컴포넌트 기반 UI 구성**
-
-![React](https://img.shields.io/badge/React-20232A?style=flat-square\&logo=react\&logoColor=61DAFB)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square\&logo=typescript\&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS-1572B6?style=flat-square\&logo=css3\&logoColor=white)
-![Fetch API](https://img.shields.io/badge/Fetch%20API-F7DF1E?style=flat-square\&logo=javascript\&logoColor=black)
-![Geolocation](https://img.shields.io/badge/Geolocation%20API-4285F4?style=flat-square\&logo=googlemaps\&logoColor=white)
-
-<br>
-
-#### 🧩 [Activity] UMC 웹 파트 Challenger
-
-> *"실무급 기술 스택을 매주 미션으로 체화하는 개발 연합 동아리"*
-
-* 대학생 개발 연합 동아리 UMC에서 **Challenger**로 활동 중
-* React, TypeScript 기반 웹 프론트엔드 개발 학습
-* Git 브랜치 전략, Discord 소통, Swagger 명세 기반 API 협업 경험
-* 핵심 가치 : **실무형 기술 스택 습득 및 협업 프로세스 경험**
-
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square\&logo=typescript\&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square\&logo=react\&logoColor=61DAFB)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square\&logo=tailwindcss\&logoColor=white)
-
-<br>
-
-#### 🧩 [Team] 레어픽 `RarePick` 🏆
-
-> *"AI 진단 × 위치 기반 추천 — 특수동물 보호자를 위한 서비스 기획"*
-
-* **솜커톤 우수상** 수상 🏆
-* 특수동물 보호자의 정보 부족 문제를 해결하기 위한 AI 기반 서비스 기획
-* Gemini API 기반 특수동물 증상 분석 흐름 설계
-* Kakao Maps API 기반 특수동물 진료 가능 병원 추천 시스템 기획
-* 핵심 가치 : **AI API와 위치 기반 API를 결합한 실전 문제 해결**
-
-![Gemini](https://img.shields.io/badge/Gemini%20API-4285F4?style=flat-square\&logo=google\&logoColor=white)
-![Kakao Maps](https://img.shields.io/badge/Kakao%20Maps%20API-FFCD00?style=flat-square\&logo=kakao\&logoColor=black)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square\&logo=react\&logoColor=61DAFB)
-![Award](https://img.shields.io/badge/Award-솜커톤%20우수상-c4b5fd?style=flat-square)
+| 기간 | 활동 |
+| --- | --- |
+| 2026.09 ~ 현재 | UMC 모바일 파트 Challenger |
+| 2026.03 ~ 2026.08 | UMC 웹 파트 Challenger · 팀 프로젝트 Pebble 프론트엔드 |
+| 2026.05 | 솜커톤 우수상 (RarePick) |
 
 <br>
 
@@ -165,43 +151,54 @@
 
 ### Frontend
 
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge\&logo=react\&logoColor=61DAFB)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge\&logo=typescript\&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge\&logo=html5\&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge\&logo=css3\&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind-06B6D4?style=for-the-badge\&logo=tailwindcss\&logoColor=white)
-
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge\&logo=vite\&logoColor=white)
-![React Router](https://img.shields.io/badge/React%20Router-CA4245?style=for-the-badge\&logo=reactrouter\&logoColor=white)
-
-<br>
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+![React Router](https://img.shields.io/badge/React%20Router-CA4245?style=for-the-badge&logo=reactrouter&logoColor=white)
 
 ### Backend & Database
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge\&logo=openjdk\&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+![Spring Security](https://img.shields.io/badge/Spring%20Security-6DB33F?style=for-the-badge&logo=springsecurity&logoColor=white)
+![JPA](https://img.shields.io/badge/Spring%20Data%20JPA-6DB33F?style=for-the-badge)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white)
 ![JSP](https://img.shields.io/badge/JSP-4B5563?style=for-the-badge)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge\&logo=mysql\&logoColor=white)
 
+### Infra & DevOps
 
-<br>
+![AWS EC2](https://img.shields.io/badge/AWS%20EC2-FF9900?style=for-the-badge&logo=amazonec2&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+
+### Data & AI
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![pandas](https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![OpenAI](https://img.shields.io/badge/OpenAI%20API-412991?style=for-the-badge&logo=openai&logoColor=white)
+
+### Embedded & IoT
+
+![C](https://img.shields.io/badge/C%2FC++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white)
+![Raspberry Pi](https://img.shields.io/badge/Raspberry%20Pi-A22846?style=for-the-badge&logo=raspberrypi&logoColor=white)
+![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white)
 
 ### Tools & Collaboration
 
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)
-![Notion](https://img.shields.io/badge/Notion-000000?style=for-the-badge\&logo=notion\&logoColor=white)
-![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge\&logo=discord\&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge\&logo=vercel\&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge\&logo=visualstudiocode\&logoColor=white)
-
-<br>
-
-### Programming & Embedded
-
-![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge\&logo=c\&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)
-![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge\&logo=arduino\&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Notion](https://img.shields.io/badge/Notion-000000?style=for-the-badge&logo=notion&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
+![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 
 <br>
 
@@ -209,11 +206,10 @@
 
 ## 📌 Currently Learning
 
-* React와 TypeScript 기반 컴포넌트 설계
-* API 명세 기반 프론트엔드 협업
-* 상태 관리와 서버 상태 관리
-* 사용자 경험을 고려한 UI/UX 설계
-* 프로젝트 배포 및 유지보수 흐름
+* UMC 모바일 파트에서 모바일 앱 개발
+* Spring Boot 기반 API 설계와 테스트 (동시성, Testcontainers)
+* 서비스 운영: 배포 자동화, HTTPS, 모니터링
+* 프론트엔드와 백엔드를 잇는 API 명세 기반 협업
 
 <br>
 
@@ -221,17 +217,15 @@
 
 ## 📩 Contact
 
-| 구분            | 링크                                                                                 |
-| ------------- | ---------------------------------------------------------------------------------- |
-| 📧 Email      | `coth4498@naver.com`                                                               |
-| 🐱 GitHub     | https://github.com/Chae102                                                         |
+| 구분 | 링크 |
+| --- | --- |
+| 📧 Email | `coth4498@naver.com` |
+| 🐱 GitHub | https://github.com/Chae102 |
 | 📄 Notion 이력서 | [바로가기](https://app.notion.com/p/38198896a76e80f0aeb3dca2a4d5fc4e?source=copy_link) |
-| 🖥 Portfolio  | [배포 포트폴리오 바로가기](https://lcr-s-portfolio.vercel.app/)                                                  |
+| 🖥 Portfolio | [포트폴리오 바로가기](https://lcr-s-portfolio.vercel.app/) |
 
 <br>
 
----
-
 <!-- 푸터 웨이브 배너 -->
 
-![footer](https://capsule-render.vercel.app/api?type=waving\&color=0:6366f1,50:818cf8,100\:c4b5fd\&height=130\&section=footer\&fontSize=90)
+![footer](https://capsule-render.vercel.app/api?type=waving&color=0:6366f1,50:818cf8,100:c4b5fd&height=130&section=footer)
