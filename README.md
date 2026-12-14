@@ -11,8 +11,8 @@
 * 🏫 동양미래대학교 컴퓨터소프트웨어공학과 2학년
 * 💻 React · TypeScript로 화면을, Java · Spring Boot · MySQL로 서버를 만듭니다
 * 🚀 총학생회 물품 대여 시스템 **빌려드립니다** 백엔드·인프라 개발 및 운영 배포
-* 📱 UMC 모바일 파트 **Challenger** 활동 중 (2026.09 ~) · 이전 웹 파트 (2026.03 ~ 2026.08)
-* 🏆 솜커톤 **우수상** `RarePick`
+* 📱 UMC PE(개발자) 모바일 파트 **Challenger** 활동 중 (2026.09 ~) · 이전 PE 웹 파트 (2026.03 ~ 2026.08)
+* 🏆 2026 SW개발보안 경진대회 **우수상** `이어가기` · 솜커톤 **우수상** `RarePick`
 * 📬 `coth4498@naver.com`
 
 <br>
@@ -74,11 +74,29 @@
 
 <br>
 
+### 🎓 [Team · 공모전 🏆] 이어가기 `Ieogagi`
+
+> *"배정 기간이 곧 열람 권한이다." — 아동센터 봉사 멘토 인계 수첩*
+
+* **2026 SW개발보안 경진대회 결선 우수상** (첨단분야 혁신융합대학 사업협의회장상) · 결선 11팀
+* 멘토가 바뀌어도 아이의 학습 기록이 이어지고, 멘토는 담당자가 정한 배정 기간에만 기록을 볼 수 있는 보안 설계 웹 서비스
+* **보안 테스트 담당:** 수동 공격 시나리오로 권한·인증 설계 검증 · 팀 공통으로 사용성 점검과 시연 영상 제작
+* 아동 단위 권한 확인 일원화, 메모 AES-256-GCM 암호화, 자체 Semgrep 규칙 26개, KISA 보안약점 49항목 대조
+* 2026.09 ~ 2026.11 · 4명 · [GitHub](https://github.com/Chae102/2026_Sogaeding_Ieogagi) · [시연 영상](https://youtu.be/NphndDwIK5k)
+
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Semgrep](https://img.shields.io/badge/Semgrep-2D6DB5?style=flat-square)
+![Docker](https://img.shields.io/badge/Docker%20Compose-2496ED?style=flat-square&logo=docker&logoColor=white)
+
+<br>
+
 ### 🎓 [Team · UMC] Pebble
 
 > *"할 일은 가볍게, 마감은 확실하게." — Category → Milestone → Task 계층형 투두리스트*
 
-* UMC 웹 파트 팀 프로젝트 (프론트엔드 4명 · 백엔드 6명)
+* UMC PE 웹 파트 팀 프로젝트 (프론트엔드 4명 · 백엔드 6명)
 * **Frontend 담당:** 랜딩·설정 페이지 구현, 인증·캘린더·리포트 등 앱 전반 다크모드 적용, 공통 컴포넌트 스타일 정리
 * 프론트엔드 저장소 최다 커밋 · PR마다 타입 검사·린트·테스트·빌드 자동 검증
 * 2026.06 ~ 2026.08 · [GitHub](https://github.com/umc-pebble/Pebble-Frontend) · [배포](https://pebble-frontend-six.vercel.app)
@@ -139,8 +157,9 @@
 
 | 기간 | 활동 |
 | --- | --- |
-| 2026.09 ~ 현재 | UMC 모바일 파트 Challenger |
-| 2026.03 ~ 2026.08 | UMC 웹 파트 Challenger · 팀 프로젝트 Pebble 프론트엔드 |
+| 2026.09 ~ 현재 | UMC PE(개발자) 모바일 파트 Challenger |
+| 2026.11 | 2026 SW개발보안 경진대회 우수상 · 사업협의회장상 (이어가기) |
+| 2026.03 ~ 2026.08 | UMC PE(개발자) 웹 파트 Challenger · 팀 프로젝트 Pebble 프론트엔드 |
 | 2026.05 | 솜커톤 우수상 (RarePick) |
 
 <br>
@@ -206,7 +225,7 @@
 
 ## 📌 Currently Learning
 
-* UMC 모바일 파트에서 모바일 앱 개발
+* UMC PE 모바일 파트에서 모바일 앱 개발
 * Spring Boot 기반 API 설계와 테스트 (동시성, Testcontainers)
 * 서비스 운영: 배포 자동화, HTTPS, 모니터링
 * 프론트엔드와 백엔드를 잇는 API 명세 기반 협업
