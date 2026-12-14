@@ -11,7 +11,7 @@
 * 🏫 동양미래대학교 컴퓨터소프트웨어공학과 2학년
 * 💻 React · TypeScript로 화면을, Java · Spring Boot · MySQL로 서버를 만듭니다
 * 🚀 총학생회 물품 대여 시스템 **빌려드립니다** 백엔드·인프라 개발 및 운영 배포
-* 📱 UMC PE(개발자) 모바일 파트 **Challenger** 활동 중 (2026.09 ~) · 이전 PE 웹 파트 (2026.03 ~ 2026.08)
+* 📱 UMC 11기 PE(개발자) 모바일 파트 **Challenger** 활동 중 (2026.09 ~) · 이전 10기 웹 파트 (2026.03 ~ 2026.08)
 * 🏆 2026 SW개발보안 경진대회 **우수상** `이어가기` · 솜커톤 **우수상** `RarePick`
 * 📬 `coth4498@naver.com`
 
@@ -96,7 +96,7 @@
 
 > *"할 일은 가볍게, 마감은 확실하게." — Category → Milestone → Task 계층형 투두리스트*
 
-* UMC PE 웹 파트 팀 프로젝트 (프론트엔드 4명 · 백엔드 6명)
+* UMC 10기 웹 파트 팀 프로젝트 (프론트엔드 4명 · 백엔드 6명)
 * **Frontend 담당:** 랜딩·설정 페이지 구현, 인증·캘린더·리포트 등 앱 전반 다크모드 적용, 공통 컴포넌트 스타일 정리
 * 프론트엔드 저장소 최다 커밋 · PR마다 타입 검사·린트·테스트·빌드 자동 검증
 * 2026.06 ~ 2026.08 · [GitHub](https://github.com/umc-pebble/Pebble-Frontend) · [배포](https://pebble-frontend-six.vercel.app)
@@ -157,9 +157,9 @@
 
 | 기간 | 활동 |
 | --- | --- |
-| 2026.09 ~ 현재 | UMC PE(개발자) 모바일 파트 Challenger |
+| 2026.09 ~ 현재 | UMC 11기 PE(개발자) 모바일 파트 Challenger |
 | 2026.11 | 2026 SW개발보안 경진대회 우수상 · 사업협의회장상 (이어가기) |
-| 2026.03 ~ 2026.08 | UMC PE(개발자) 웹 파트 Challenger · 팀 프로젝트 Pebble 프론트엔드 |
+| 2026.03 ~ 2026.08 | UMC 10기 웹 파트 Challenger · 팀 프로젝트 Pebble 프론트엔드 |
 | 2026.05 | 솜커톤 우수상 (RarePick) |
 
 <br>
@@ -225,7 +225,7 @@
 
 ## 📌 Currently Learning
 
-* UMC PE 모바일 파트에서 모바일 앱 개발
+* UMC 11기 PE 모바일 파트에서 모바일 앱 개발
 * Spring Boot 기반 API 설계와 테스트 (동시성, Testcontainers)
 * 서비스 운영: 배포 자동화, HTTPS, 모니터링
 * 프론트엔드와 백엔드를 잇는 API 명세 기반 협업
