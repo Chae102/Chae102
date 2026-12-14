@@ -5,6 +5,10 @@
     <img src="https://img.shields.io/badge/Portfolio-1a1c20?style=for-the-badge&logo=vercel&logoColor=white"/>
   </a>
 
+  <a href="https://app.notion.com/p/43698896a76e81ab89d3edd8191add70">
+    <img src="https://img.shields.io/badge/Notion_Portfolio-1a1c20?style=for-the-badge&logo=notion&logoColor=white"/>
+  </a>
+
   <a href="https://app.notion.com/p/38198896a76e80f0aeb3dca2a4d5fc4e?source=copy_link">
     <img src="https://img.shields.io/badge/Resume-1a1c20?style=for-the-badge&logo=notion&logoColor=white"/>
   </a>
@@ -86,7 +90,7 @@ Category → Milestone → Task로 이어지는 계층형 투두리스트입니�
 
 [Repository](https://github.com/Chae102/autonomous-battle-kart) · [시연 영상](https://github.com/Chae102/autonomous-battle-kart/blob/main/docs/demo.mp4) · [구현 상세](https://lcr-s-portfolio.vercel.app/projects/battle-kart)
 
-<p align="center"><sub>그 밖의 프로젝트(이어가기, TIREON, REWIND, A.R.I. 등)는 <a href="https://lcr-s-portfolio.vercel.app">포트폴리오</a>에서 볼 수 있어요.</sub></p>
+<p align="center"><sub>그 밖의 프로젝트(이어가기, TIREON, REWIND, A.R.I. 등)는 <a href="https://lcr-s-portfolio.vercel.app">포트폴리오 사이트</a>나 <a href="https://app.notion.com/p/43698896a76e81ab89d3edd8191add70">노션 포트폴리오</a>에서 볼 수 있어요.</sub></p>
 
 ---
 
