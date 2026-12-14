@@ -1,8 +1,12 @@
 <div align="center">
+  <img width="520" src="./title.png" alt="chaerin's GITHUB" />
+</div>
+
+<br />
+
+<div align="center">
 
 <img align="right" width="400" src="https://github-pixel-stats-hosted.vercel.app/Chae102/stats.svg" alt="Chae102 GitHub activity" />
-
-### 💻 chaerin's GITHUB 💻
 
 <a href="https://lcr-s-portfolio.vercel.app"><img src="https://img.shields.io/badge/Portfolio-1a1c20?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
 <a href="https://app.notion.com/p/38198896a76e80f0aeb3dca2a4d5fc4e?source=copy_link"><img src="https://img.shields.io/badge/Notion-000000?style=for-the-badge&logo=notion&logoColor=white" alt="Notion 이력서" /></a>
