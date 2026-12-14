@@ -10,7 +10,7 @@
 
 * 🏫 동양미래대학교 컴퓨터소프트웨어공학과 2학년
 * 💻 React · TypeScript로 화면을, Java · Spring Boot · MySQL로 서버를 만듭니다
-* 🚀 총학생회 물품 대여 시스템 **빌려드립니다** 백엔드·인프라 개발 및 운영 배포
+* 🚀 총학생회 물품 대여 시스템 **빌려드립니다** 백엔드·인프라 개발 및 배포 (실서비스 운영 예정)
 * 📱 UMC 11기 PE(개발자) 모바일 파트 **Challenger** 활동 중 (2026.09 ~) · 이전 10기 웹 파트 (2026.03 ~ 2026.08)
 * 🏆 2026 SW개발보안 경진대회 **우수상** `이어가기` · 솜커톤 **우수상** `RarePick`
 * 📬 `coth4498@naver.com`
@@ -33,7 +33,7 @@
 
 ## ⭐ 대표 프로젝트 (Featured)
 
-### 🎓 [Team · 실서비스] 빌려드립니다 `Campus Loan`
+### 🎓 [Team · 실서비스 운영 예정] 빌려드립니다 `Campus Loan`
 
 > *"빌리는 건 간편하게, 관리는 확실하게." — 동양미래대학교 총학생회 물품 대여 관리 시스템*
 
@@ -41,7 +41,7 @@
 * **Backend · Infra 담당:** 레포 초기 설정, DB·API 설계, 대여·반납·운영 정책 구현, 외부 API 연동, AWS 배포
 * 운영시간·공휴일·시험기간·재고·이용 제한을 서버가 검사해 신청 가능 여부를 즉시 안내
 * SOLAPI 문자 알림, 공휴일 API, Google Sheets 당직표 연동 · 관리자 동시 승인 동시성 테스트
-* Docker Compose + Nginx + Let's Encrypt로 AWS EC2에 HTTPS 운영 배포
+* Docker Compose + Nginx + Let's Encrypt로 AWS EC2에 HTTPS 배포 (실서비스 운영 예정)
 * 2026.11 ~ 2026.12 · 2명 · [GitHub](https://github.com/dmu-loan/campus-loan) · [서비스](https://dmu-loan.duckdns.org) · [시연 영상](https://youtu.be/msQ9DK5V0uQ)
 
 ![Java](https://img.shields.io/badge/Java%2017-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
